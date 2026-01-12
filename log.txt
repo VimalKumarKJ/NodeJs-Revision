@@ -1,0 +1,4 @@
+
+GET - /
+GET - /favicon.ico
+GET - /api/users
